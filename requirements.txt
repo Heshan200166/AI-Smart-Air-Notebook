@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+numpy
+PyQt6
+easyocr
+sympy
+sounddevice
+soundfile
+openai-whisper
+torch
+ffmpeg-python
